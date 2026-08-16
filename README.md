@@ -4,6 +4,8 @@
 
 dsh（DeepSeek Harness）client UI 插件：**侧边栏底部三个入口 + 浮层面板**，集中管理自建插件的设置、技能与 MCP 服务器。
 
+![插件设置中心截图](docs/screenshot.png)
+
 ## 入口与面板
 
 入口位于 Web 侧边栏底部 action 区（`sidebar.footer.action` slot），与官方 cordis 卡片入口同排。三个入口各打开一个左下浮层面板（同时只开一个）：
