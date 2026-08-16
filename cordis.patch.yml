@@ -1,0 +1,6 @@
+# dsh-plugin-settings-hub bundle patch: one plugin row over the profile root.
+# The row is addressed by id from later user patches; last write per row wins.
+- insert:
+    - id: dsh-plugin-settings-hub
+      name: dsh-plugin-settings-hub
+      config: {}
